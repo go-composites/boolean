@@ -5,9 +5,9 @@ go 1.27.1
 require (
 	github.com/go-composites/error v0.0.0-20261129154636-04297b092b70
 	github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76
-	github.com/go-composites/result v0.0.0-20261129154641-76a20e7f0de3
+	github.com/go-composites/result v0.0.0-20261201102602-d01bf3019126
 	github.com/go-composites/string v0.0.0-20261129142241-4eec95fd3ecc
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 )
 
