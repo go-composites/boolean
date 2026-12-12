@@ -8,8 +8,8 @@ github.com/gkampitakis/go-snaps v0.5.26 h1:VfkeOaXuasUbZlG9iS+e5yzFeVpmtLmAJnaDY
 github.com/gkampitakis/go-snaps v0.5.26/go.mod h1:uy3lVzCCRRsAwYqSocyw5fY8xRLCYEfqoOJNxr8HonM=
 github.com/go-composites/array v0.0.0-20261108005945-6e532871dc66 h1:7EN7+azo7O0Hl8zyih/V+EpxN3zEyawebjzHUCQO3Eg=
 github.com/go-composites/array v0.0.0-20261108005945-6e532871dc66/go.mod h1:riUQ4v3IKmYugWIir2dA3XylDtHqQShtceV5+f7gF+U=
-github.com/go-composites/error v0.0.0-20261129154636-04297b092b70 h1:AsRpYIKZCE6JpcIkxaNKrbFGaNQZP7xD6Ct3qB1cQnY=
-github.com/go-composites/error v0.0.0-20261129154636-04297b092b70/go.mod h1:ctI5AT14ROySZ9eS3fIYGiwlPnpZRlPhGqpFuOTpZ5k=
+github.com/go-composites/error v0.0.0-20261210101038-26b1806a5448 h1:TkMC+U/MM57lk/NoWs/Cd8uKFzGgffotJdCIanGKRSI=
+github.com/go-composites/error v0.0.0-20261210101038-26b1806a5448/go.mod h1:CKr/G01GZxA3JRamqmxjLfMv//9ho3NvoMxiGqfMZ+A=
 github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76 h1:4BbtLIZsz6k1Rbi5/9gQbJ0GkvtesOi8/ouz2YVpEhM=
 github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76/go.mod h1:LDeybE7/67ZQOTbvo/ciq0kGnmJ/0cJuXJKJLXcG01g=
 github.com/go-composites/result v0.0.0-20261201102602-d01bf3019126 h1:38d7IB7fefwCp61DGtQa1EkdyB1ZAOLrczlDkH+KOAg=
