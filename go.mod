@@ -3,26 +3,26 @@ module github.com/go-composites/boolean
 go 1.27.1
 
 require (
-	github.com/go-composites/error v0.0.0-20261210101038-26b1806a5448
+	github.com/go-composites/error v0.0.0-20261221005537-a63d09d9f61a
 	github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76
-	github.com/go-composites/result v0.0.0-20261212114449-994f5bb66531
-	github.com/go-composites/string v0.0.0-20261129142241-4eec95fd3ecc
-	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	github.com/go-composites/result v0.0.0-20261223015924-82d5df1de867
+	github.com/go-composites/string v0.0.0-20261217020558-4b6f4ea7d7e6
+	github.com/onsi/ginkgo/v2 v2.40.3
+	github.com/onsi/gomega v1.47.5
 )
 
 require (
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
-	github.com/go-composites/array v0.0.0-20261108005945-6e532871dc66 // indirect
+	github.com/go-composites/array v0.0.0-20261216094100-7f94feae20e1 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261207092506-5fc685c84086 // indirect
+	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/mod v0.44.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
-	golang.org/x/tools v0.53.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
+	golang.org/x/tools v0.54.0 // indirect
 )
